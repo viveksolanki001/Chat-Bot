@@ -1,0 +1,100 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: modalOverlayIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.overlayClosing {
+  animation: modalOverlayOut 0.28s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.modal {
+  background: var(--chatbox-bg);
+  border: 2px solid var(--chatbox-border);
+  border-radius: 1.5rem;
+  width: 90%;
+  max-width: 450px;
+  padding: 2rem;
+  color: var(--text);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  position: relative;
+  transform-origin: calc(100% - 40px) 20px;
+  will-change: transform, opacity;
+  animation: modalContentIn 0.4s cubic-bezier(0.34, 1.25, 0.64, 1) forwards;
+}
+
+.modalClosing {
+  animation: modalContentOut 0.28s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.closeBtn {
+  font-size: 1.5rem;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.optionGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.optionGroup label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.select, .input {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--chatbox-border);
+  background: var(--input-bg);
+  color: var(--text);
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.clearBtn {
+  background: #dc2626;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  transition: opacity 0.2s;
+}
+
+.clearBtn:hover {
+  opacity: 0.9;
+}

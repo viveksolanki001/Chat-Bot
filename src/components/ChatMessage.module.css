@@ -1,0 +1,59 @@
+.messageWrapper {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  animation: slideUpFade 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  max-width: 85%;
+}
+
+.userWrapper {
+  margin-left: auto;
+  flex-direction: row-reverse;
+}
+
+.aiWrapper {
+  margin-right: auto;
+}
+
+.avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.userAvatar {
+  background: var(--bubble-user);
+  color: var(--bubble-user-text);
+}
+
+.aiAvatar {
+  background: var(--bubble-ai);
+  border: 2px solid var(--bubble-ai-border);
+  color: var(--text);
+}
+
+.bubble {
+  padding: 1rem 1.25rem;
+  border-radius: 1.25rem;
+  line-height: 1.5;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.userBubble {
+  background: var(--bubble-user);
+  color: var(--bubble-user-text);
+  border-bottom-right-radius: 0.25rem;
+}
+
+.aiBubble {
+  background: var(--bubble-ai);
+  color: var(--bubble-ai-text);
+  border: 2px solid var(--bubble-ai-border);
+  border-bottom-left-radius: 0.25rem;
+}
